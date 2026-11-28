@@ -4,6 +4,7 @@
 |---|---|---|
 | Buildings, roads props, streetlights, cars, bushes, watertower (citybits) | KayKit City Builder Bits 1.0 - github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 | CC0 |
 | Character (Rogue, animated) | KayKit Character Pack Adventurers 1.0 - github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0 | CC0 |
+| Sky HDRI wasteland_clouds_puresky (1K) | Poly Haven - polyhaven.com/hdris/wasteland-clouds-puresky | CC0 |
 | Asphalt, sand, brick pavement, plaster textures (1K) | Poly Haven - polyhaven.com (asphalt_02, coast_sand_02, brick_pavement_02, plastered_wall_04) | CC0 |
 | Nile water, palm trees, minaret, street layout, all code | Self-made in Godot 4.7.2 | - |
 
